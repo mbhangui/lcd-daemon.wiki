@@ -40,5 +40,5 @@ svc(8)
 envdir(8)
 multilog(8)
 [pilcd(1)](https://github.com/mbhangui/lcd-daemon/wiki/pilcd.1),
-lcd-daemon(8)
-notify-daemon(8)
+[lcd-daemon(8)](https://github.com/mbhangui/lcd-daemon/wiki/lcd-daemon.8),
+[notify-daemon(8)](https://github.com/mbhangui/lcd-daemon/wiki/notify-daemon.8)
